@@ -1,0 +1,2 @@
+RunNumber,TopK,MaxStates,MaxTime,ExtractedNumberOfStates,EquivalenceQueryCount,MembershipQueryCount,Time(s),TotalErrorRate,V_ErrorRate,Inv_ErrorRate
+0,30000,2500,2000,1135,10,11300991,2000.0002160072327,19.8545,36.7719,0.3347

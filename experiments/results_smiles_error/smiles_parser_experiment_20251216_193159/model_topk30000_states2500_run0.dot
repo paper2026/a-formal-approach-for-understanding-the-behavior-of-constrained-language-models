@@ -1,0 +1,13 @@
+digraph "DFA - 36249487285f4e4bb70d3b21fee2305f" {
+	rankdir=LR size="8,5"
+	node [shape=doublecircle]
+	F
+	node [shape=circle]
+	"ϵ" -> F [label="*, B, Br, C, Cl, F, I, N, O, P, S"]
+	"ϵ" -> "ϵ" [label="Σ - {*, B, Br, C, Cl, F, I, N, O, P, S}"]
+	F -> F [label="*, >, B, Br, C, Cl, F, I, N, O, P, S"]
+	F -> "ϵ" [label="Σ - {*, >, B, Br, C, Cl, F, I, N, O, P, S}"]
+	node [shape=point]
+	start
+	start -> "ϵ"
+}

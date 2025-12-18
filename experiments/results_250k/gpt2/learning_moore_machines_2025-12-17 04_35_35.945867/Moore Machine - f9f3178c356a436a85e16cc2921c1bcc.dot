@@ -1,0 +1,17 @@
+digraph moore_machine {
+	rankdir=LR size="8,5"
+	node [shape=circle]
+	"." [label="./0"]
+	"." -> ".,6" [label="Σ - {.}"]
+	"." -> "0,.,0" [label="."]
+	"ϵ" [label="ϵ/0"]
+	"ϵ" -> "0,.,0" [label="Σ - {.}"]
+	"ϵ" -> "." [label="."]
+	".,6" [label=".,6/1"]
+	".,6" -> "0,.,0" [label="Σ"]
+	"0,.,0" [label="0,.,0/0"]
+	"0,.,0" -> "0,.,0" [label="Σ"]
+	node [shape=point]
+	start
+	start -> "ϵ"
+}

@@ -1,0 +1,32 @@
+digraph "DFA - c5aef47264064d3c9ddc5f189b750ca2" {
+	rankdir=LR size="8,5"
+	node [shape=doublecircle]
+	7
+	0
+	"7,6,e,3"
+	node [shape=circle]
+	"7,6,e" -> "7,6,e,3" [label="Σ - {-, ., e}"]
+	"7,6,e" -> "7,6,e,-" [label="-"]
+	"7,6,e" -> "e,6" [label="., e"]
+	"ϵ" -> 7 [label="Σ - {-, ., 0, e}"]
+	"ϵ" -> "-" [label="-"]
+	"ϵ" -> "e,6" [label="., e"]
+	"ϵ" -> 0 [label=0]
+	"7,6,e,-" -> "7,6,e,3" [label="Σ - {-, ., e}"]
+	"7,6,e,-" -> "e,6" [label="-, ., e"]
+	"e,6" -> "e,6" [label="Σ"]
+	7 -> 7 [label="Σ - {-, ., e}"]
+	7 -> "e,6" [label="-"]
+	7 -> "7,6,e" [label=e]
+	7 -> "-" [label="."]
+	0 -> "e,6" [label="Σ - {.}"]
+	0 -> "-" [label="."]
+	"7,6,e,3" -> "7,6,e,3" [label="Σ - {-, ., e}"]
+	"7,6,e,3" -> "e,6" [label="-, ., e"]
+	"-" -> 7 [label="Σ - {-, ., 0, e}"]
+	"-" -> "e,6" [label="-, ., e"]
+	"-" -> 0 [label=0]
+	node [shape=point]
+	start
+	start -> "ϵ"
+}

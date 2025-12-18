@@ -1,0 +1,5 @@
+original_index,SMILES,parser_label,dfa_prediction,length
+739,Cc1n[se]nc1C,True,False,12
+803,CCC[SiH](C)C,True,False,12
+821,C[Si](C)(C)C,True,False,12
+974,C[As](=O)(O)O,True,False,13

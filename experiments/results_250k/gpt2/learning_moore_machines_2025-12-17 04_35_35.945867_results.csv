@@ -1,0 +1,4 @@
+RunNumber,TopK,Epsilon,Delta,MaxStates,ExtractedNumberOfStates,EquivalenceQueryCount,MembershipQueryCount,Time(s),StoppedByBound
+0,150,0.001,0.001,11,5,3,237,60.52164697647095,
+0,200,0.001,0.001,11,5,3,237,58.35383987426758,
+0,250,0.001,0.001,11,4,3,204,60.84882998466492,

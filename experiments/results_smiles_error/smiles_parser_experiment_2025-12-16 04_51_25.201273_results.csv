@@ -1,0 +1,4 @@
+RunNumber,TopK,MaxStates,MaxTime,ExtractedNumberOfStates,EquivalenceQueryCount,MembershipQueryCount,Time(s)
+0,100,100,10,1,1,56,10.000656127929688
+0,250,100,10,19,3,12064,10.000195264816284
+0,500,100,10,18,3,11576,10.00107455253601

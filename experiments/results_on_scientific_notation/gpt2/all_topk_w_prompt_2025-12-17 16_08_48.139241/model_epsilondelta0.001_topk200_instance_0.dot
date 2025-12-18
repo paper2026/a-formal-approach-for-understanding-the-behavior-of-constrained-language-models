@@ -1,0 +1,9 @@
+digraph "DFA - 705bf6a449c94936a681574123ba4712" {
+	rankdir=LR size="8,5"
+	node [shape=doublecircle]
+	node [shape=circle]
+	"ϵ" -> "ϵ" [label="Σ"]
+	node [shape=point]
+	start
+	start -> "ϵ"
+}

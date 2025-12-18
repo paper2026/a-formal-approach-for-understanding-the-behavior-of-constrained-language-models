@@ -1,0 +1,2 @@
+RunNumber,TopK,MaxStates,MaxTime,ExtractedNumberOfStates,TotalSequences,ErrorCount,ErrorRate,Valid_Total,Valid_Correct(TP),Valid_Error(FN),Valid_ErrorRate,Invalid_Total,Invalid_Correct(TN),Invalid_Error(FP),Invalid_ErrorRate
+0,30000,100,180,116,16087,6617,41.1326,8618,2936,5682,65.9318,7469,6534,935,12.5184
